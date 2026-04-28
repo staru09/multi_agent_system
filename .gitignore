@@ -1,0 +1,9 @@
+src/.env
+.env
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+.venv/
+venv/
+src/training.log

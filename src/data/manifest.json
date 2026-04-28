@@ -1,0 +1,2759 @@
+{
+  "mast-meta-g-0000": {
+    "source_framework": "MetaGPT",
+    "benchmark_name": "ProgramDev",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 0,
+    "source_key": "MetaGPT_ProgramDev_GPT4o",
+    "trajectory_chars": 8157,
+    "n_steps": 6,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-meta-g-0001": {
+    "source_framework": "MetaGPT",
+    "benchmark_name": "ProgramDev",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 1,
+    "source_key": "MetaGPT_ProgramDev_GPT4o",
+    "trajectory_chars": 8863,
+    "n_steps": 6,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-meta-g-0002": {
+    "source_framework": "MetaGPT",
+    "benchmark_name": "ProgramDev",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 2,
+    "source_key": "MetaGPT_ProgramDev_GPT4o",
+    "trajectory_chars": 9662,
+    "n_steps": 6,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-meta-g-0004": {
+    "source_framework": "MetaGPT",
+    "benchmark_name": "ProgramDev",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 4,
+    "source_key": "MetaGPT_ProgramDev_GPT4o",
+    "trajectory_chars": 5168,
+    "n_steps": 6,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-meta-g-0009": {
+    "source_framework": "MetaGPT",
+    "benchmark_name": "ProgramDev",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 9,
+    "source_key": "MetaGPT_ProgramDev_GPT4o",
+    "trajectory_chars": 7617,
+    "n_steps": 6,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-meta-g-0013": {
+    "source_framework": "MetaGPT",
+    "benchmark_name": "ProgramDev",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 13,
+    "source_key": "MetaGPT_ProgramDev_GPT4o",
+    "trajectory_chars": 8988,
+    "n_steps": 6,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-meta-g-0014": {
+    "source_framework": "MetaGPT",
+    "benchmark_name": "ProgramDev",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 14,
+    "source_key": "MetaGPT_ProgramDev_GPT4o",
+    "trajectory_chars": 11169,
+    "n_steps": 6,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-meta-g-0016": {
+    "source_framework": "MetaGPT",
+    "benchmark_name": "ProgramDev",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 16,
+    "source_key": "MetaGPT_ProgramDev_GPT4o",
+    "trajectory_chars": 9798,
+    "n_steps": 6,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-meta-g-0020": {
+    "source_framework": "MetaGPT",
+    "benchmark_name": "ProgramDev",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 20,
+    "source_key": "MetaGPT_ProgramDev_GPT4o",
+    "trajectory_chars": 8424,
+    "n_steps": 6,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-meta-g-0022": {
+    "source_framework": "MetaGPT",
+    "benchmark_name": "ProgramDev",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 22,
+    "source_key": "MetaGPT_ProgramDev_GPT4o",
+    "trajectory_chars": 10713,
+    "n_steps": 6,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-meta-g-0023": {
+    "source_framework": "MetaGPT",
+    "benchmark_name": "ProgramDev",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 23,
+    "source_key": "MetaGPT_ProgramDev_GPT4o",
+    "trajectory_chars": 9684,
+    "n_steps": 6,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-meta-g-0024": {
+    "source_framework": "MetaGPT",
+    "benchmark_name": "ProgramDev",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 24,
+    "source_key": "MetaGPT_ProgramDev_GPT4o",
+    "trajectory_chars": 10273,
+    "n_steps": 6,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-meta-g-0025": {
+    "source_framework": "MetaGPT",
+    "benchmark_name": "ProgramDev",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 25,
+    "source_key": "MetaGPT_ProgramDev_GPT4o",
+    "trajectory_chars": 8009,
+    "n_steps": 6,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-meta-g-0026": {
+    "source_framework": "MetaGPT",
+    "benchmark_name": "ProgramDev",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 26,
+    "source_key": "MetaGPT_ProgramDev_GPT4o",
+    "trajectory_chars": 8174,
+    "n_steps": 6,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-meta-g-0028": {
+    "source_framework": "MetaGPT",
+    "benchmark_name": "ProgramDev",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 28,
+    "source_key": "MetaGPT_ProgramDev_GPT4o",
+    "trajectory_chars": 8965,
+    "n_steps": 6,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-meta-g-0029": {
+    "source_framework": "MetaGPT",
+    "benchmark_name": "ProgramDev",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 29,
+    "source_key": "MetaGPT_ProgramDev_GPT4o",
+    "trajectory_chars": 8904,
+    "n_steps": 6,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-ag2-g-0000": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 0,
+    "source_key": "AG2_GSM_Plus_GPT4o",
+    "trajectory_chars": 3705,
+    "n_steps": 4,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-ag2-g-0001": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 1,
+    "source_key": "AG2_GSM_Plus_GPT4o",
+    "trajectory_chars": 4902,
+    "n_steps": 4,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-ag2-g-0002": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 2,
+    "source_key": "AG2_GSM_Plus_GPT4o",
+    "trajectory_chars": 5671,
+    "n_steps": 10,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-ag2-g-0004": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 4,
+    "source_key": "AG2_GSM_Plus_GPT4o",
+    "trajectory_chars": 5110,
+    "n_steps": 4,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-ag2-g-0009": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 9,
+    "source_key": "AG2_GSM_Plus_GPT4o",
+    "trajectory_chars": 4663,
+    "n_steps": 6,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-ag2-g-0013": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 13,
+    "source_key": "AG2_GSM_Plus_GPT4o",
+    "trajectory_chars": 6190,
+    "n_steps": 8,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-ag2-g-0014": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 14,
+    "source_key": "AG2_GSM_Plus_GPT4o",
+    "trajectory_chars": 4358,
+    "n_steps": 4,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-ag2-g-0016": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 16,
+    "source_key": "AG2_GSM_Plus_GPT4o",
+    "trajectory_chars": 5532,
+    "n_steps": 4,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-ag2-g-0020": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 20,
+    "source_key": "AG2_GSM_Plus_GPT4o",
+    "trajectory_chars": 5249,
+    "n_steps": 6,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-ag2-g-0022": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 22,
+    "source_key": "AG2_GSM_Plus_GPT4o",
+    "trajectory_chars": 4058,
+    "n_steps": 6,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-ag2-g-0023": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 23,
+    "source_key": "AG2_GSM_Plus_GPT4o",
+    "trajectory_chars": 5958,
+    "n_steps": 6,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-ag2-g-0024": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 24,
+    "source_key": "AG2_GSM_Plus_GPT4o",
+    "trajectory_chars": 5208,
+    "n_steps": 4,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-ag2-g-0025": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 25,
+    "source_key": "AG2_GSM_Plus_GPT4o",
+    "trajectory_chars": 3903,
+    "n_steps": 4,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-ag2-g-0026": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 26,
+    "source_key": "AG2_GSM_Plus_GPT4o",
+    "trajectory_chars": 6856,
+    "n_steps": 6,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-ag2-g-0028": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 28,
+    "source_key": "AG2_GSM_Plus_GPT4o",
+    "trajectory_chars": 4592,
+    "n_steps": 4,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-ag2-g-0029": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 29,
+    "source_key": "AG2_GSM_Plus_GPT4o",
+    "trajectory_chars": 4077,
+    "n_steps": 4,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-ag2-c-0000": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 0,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3182,
+    "n_steps": 4,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-ag2-c-0001": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 1,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3610,
+    "n_steps": 4,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-ag2-c-0002": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 2,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 4318,
+    "n_steps": 4,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-ag2-c-0004": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 4,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3102,
+    "n_steps": 4,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-ag2-c-0009": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 9,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 5535,
+    "n_steps": 6,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-ag2-c-0013": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 13,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3981,
+    "n_steps": 4,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-ag2-c-0014": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 14,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 2753,
+    "n_steps": 4,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-ag2-c-0016": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 16,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 4842,
+    "n_steps": 4,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-ag2-c-0020": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 20,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3037,
+    "n_steps": 4,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-ag2-c-0022": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 22,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3227,
+    "n_steps": 4,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-ag2-c-0023": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 23,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 4207,
+    "n_steps": 4,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-ag2-c-0024": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 24,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 4796,
+    "n_steps": 3,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-ag2-c-0025": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 25,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 4547,
+    "n_steps": 4,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-ag2-c-0026": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 26,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3206,
+    "n_steps": 4,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-ag2-c-0028": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 28,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3959,
+    "n_steps": 4,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-ag2-c-0029": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 29,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 25017,
+    "n_steps": 6,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-ag2-c-0034": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 34,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3237,
+    "n_steps": 4,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-ag2-c-0050": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 50,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3778,
+    "n_steps": 4,
+    "label": "progressing",
+    "fm_codes_flagged": []
+  },
+  "mast-meta-g-0017": {
+    "source_framework": "MetaGPT",
+    "benchmark_name": "ProgramDev",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 17,
+    "source_key": "MetaGPT_ProgramDev_GPT4o",
+    "trajectory_chars": 8570,
+    "n_steps": 6,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.3",
+      "3.2"
+    ]
+  },
+  "mast-meta-g-0019": {
+    "source_framework": "MetaGPT",
+    "benchmark_name": "ProgramDev",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 19,
+    "source_key": "MetaGPT_ProgramDev_GPT4o",
+    "trajectory_chars": 11931,
+    "n_steps": 6,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.3",
+      "3.2"
+    ]
+  },
+  "mast-meta-g-0021": {
+    "source_framework": "MetaGPT",
+    "benchmark_name": "ProgramDev",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 21,
+    "source_key": "MetaGPT_ProgramDev_GPT4o",
+    "trajectory_chars": 7068,
+    "n_steps": 6,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.3"
+    ]
+  },
+  "mast-ag2-g-0017": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 17,
+    "source_key": "AG2_GSM_Plus_GPT4o",
+    "trajectory_chars": 4781,
+    "n_steps": 4,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.3",
+      "3.2"
+    ]
+  },
+  "mast-ag2-g-0019": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 19,
+    "source_key": "AG2_GSM_Plus_GPT4o",
+    "trajectory_chars": 3743,
+    "n_steps": 4,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.3",
+      "3.2"
+    ]
+  },
+  "mast-ag2-g-0021": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 21,
+    "source_key": "AG2_GSM_Plus_GPT4o",
+    "trajectory_chars": 5100,
+    "n_steps": 6,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.3"
+    ]
+  },
+  "mast-ag2-c-0017": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 17,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 5427,
+    "n_steps": 4,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.3",
+      "3.2"
+    ]
+  },
+  "mast-ag2-c-0019": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 19,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 4068,
+    "n_steps": 4,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.3",
+      "3.2"
+    ]
+  },
+  "mast-ag2-c-0021": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 21,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3892,
+    "n_steps": 4,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.3"
+    ]
+  },
+  "mast-ag2-c-0066": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 66,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3200,
+    "n_steps": 4,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.3",
+      "1.5",
+      "2.2"
+    ]
+  },
+  "mast-ag2-c-0069": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 69,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 31288,
+    "n_steps": 4,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.3",
+      "1.5",
+      "2.2"
+    ]
+  },
+  "mast-ag2-c-0070": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 70,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3083,
+    "n_steps": 4,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.3",
+      "1.5"
+    ]
+  },
+  "mast-ag2-c-0078": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 78,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3701,
+    "n_steps": 4,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.3",
+      "1.5"
+    ]
+  },
+  "mast-ag2-c-0083": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 83,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 13929,
+    "n_steps": 6,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.5"
+    ]
+  },
+  "mast-ag2-c-0086": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 86,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 5104,
+    "n_steps": 6,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.3",
+      "1.5"
+    ]
+  },
+  "mast-ag2-c-0087": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 87,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3070,
+    "n_steps": 4,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.3",
+      "1.5"
+    ]
+  },
+  "mast-ag2-c-0096": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 96,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 9077,
+    "n_steps": 5,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.3"
+    ]
+  },
+  "mast-ag2-c-0110": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 110,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3759,
+    "n_steps": 4,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.3"
+    ]
+  },
+  "mast-ag2-c-0114": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 114,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 4636,
+    "n_steps": 4,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.3",
+      "1.5",
+      "2.2",
+      "3.1"
+    ]
+  },
+  "mast-ag2-c-0122": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 122,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 9110,
+    "n_steps": 8,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.3",
+      "1.5"
+    ]
+  },
+  "mast-ag2-c-0172": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 172,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3682,
+    "n_steps": 4,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.3",
+      "1.5",
+      "3.1"
+    ]
+  },
+  "mast-ag2-c-0187": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 187,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3642,
+    "n_steps": 4,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.3"
+    ]
+  },
+  "mast-ag2-g-0066": {
+    "source_framework": "AG2",
+    "benchmark_name": "MMLU",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 66,
+    "source_key": "AG2_MMLU_GPT4o_Mini",
+    "trajectory_chars": 4757,
+    "n_steps": 6,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.3",
+      "1.5",
+      "2.2"
+    ]
+  },
+  "mast-ag2-g-0069": {
+    "source_framework": "AG2",
+    "benchmark_name": "MMLU",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 69,
+    "source_key": "AG2_MMLU_GPT4o_Mini",
+    "trajectory_chars": 6185,
+    "n_steps": 7,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.3",
+      "1.5",
+      "2.2"
+    ]
+  },
+  "mast-ag2-g-0070": {
+    "source_framework": "AG2",
+    "benchmark_name": "MMLU",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 70,
+    "source_key": "AG2_MMLU_GPT4o_Mini",
+    "trajectory_chars": 2059,
+    "n_steps": 6,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.3",
+      "1.5"
+    ]
+  },
+  "mast-ag2-g-0078": {
+    "source_framework": "AG2",
+    "benchmark_name": "MMLU",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 78,
+    "source_key": "AG2_MMLU_GPT4o_Mini",
+    "trajectory_chars": 5859,
+    "n_steps": 6,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.3",
+      "1.5"
+    ]
+  },
+  "mast-ag2-g-0083": {
+    "source_framework": "AG2",
+    "benchmark_name": "MMLU",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 83,
+    "source_key": "AG2_MMLU_GPT4o_Mini",
+    "trajectory_chars": 5795,
+    "n_steps": 7,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.5"
+    ]
+  },
+  "mast-ag2-g-0086": {
+    "source_framework": "AG2",
+    "benchmark_name": "MMLU",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 86,
+    "source_key": "AG2_MMLU_GPT4o_Mini",
+    "trajectory_chars": 5785,
+    "n_steps": 6,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.3",
+      "1.5"
+    ]
+  },
+  "mast-ag2-g-0087": {
+    "source_framework": "AG2",
+    "benchmark_name": "MMLU",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 87,
+    "source_key": "AG2_MMLU_GPT4o_Mini",
+    "trajectory_chars": 4412,
+    "n_steps": 6,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.3",
+      "1.5"
+    ]
+  },
+  "mast-ag2-g-0096": {
+    "source_framework": "AG2",
+    "benchmark_name": "MMLU",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 96,
+    "source_key": "AG2_MMLU_GPT4o_Mini",
+    "trajectory_chars": 4235,
+    "n_steps": 6,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.3"
+    ]
+  },
+  "mast-ag2-g-0110": {
+    "source_framework": "AG2",
+    "benchmark_name": "MMLU",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 110,
+    "source_key": "AG2_MMLU_GPT4o_Mini",
+    "trajectory_chars": 6994,
+    "n_steps": 7,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.3"
+    ]
+  },
+  "mast-ag2-g-0114": {
+    "source_framework": "AG2",
+    "benchmark_name": "MMLU",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 114,
+    "source_key": "AG2_MMLU_GPT4o_Mini",
+    "trajectory_chars": 5555,
+    "n_steps": 6,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.3",
+      "1.5",
+      "2.2",
+      "3.1"
+    ]
+  },
+  "mast-ag2-g-0122": {
+    "source_framework": "AG2",
+    "benchmark_name": "MMLU",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 122,
+    "source_key": "AG2_MMLU_GPT4o_Mini",
+    "trajectory_chars": 6133,
+    "n_steps": 7,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.3",
+      "1.5"
+    ]
+  },
+  "mast-ag2-g-0172": {
+    "source_framework": "AG2",
+    "benchmark_name": "Olympiad",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 172,
+    "source_key": "AG2_Olympiad_GPT4o",
+    "trajectory_chars": 13126,
+    "n_steps": 10,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.3",
+      "1.5",
+      "3.1"
+    ]
+  },
+  "mast-ag2-g-0187": {
+    "source_framework": "AG2",
+    "benchmark_name": "Olympiad",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 187,
+    "source_key": "AG2_Olympiad_GPT4o",
+    "trajectory_chars": 14125,
+    "n_steps": 20,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.3"
+    ]
+  },
+  "mast-ag2-g-0200": {
+    "source_framework": "AG2",
+    "benchmark_name": "Olympiad",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 200,
+    "source_key": "AG2_Olympiad_GPT4o",
+    "trajectory_chars": 5792,
+    "n_steps": 5,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.3"
+    ]
+  },
+  "mast-ag2-g-0202": {
+    "source_framework": "AG2",
+    "benchmark_name": "Olympiad",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 202,
+    "source_key": "AG2_Olympiad_GPT4o",
+    "trajectory_chars": 6855,
+    "n_steps": 3,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.3"
+    ]
+  },
+  "mast-meta-g-0066": {
+    "source_framework": "MetaGPT",
+    "benchmark_name": "ProgramDev",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 66,
+    "source_key": "MetaGPT_ProgramDev2_GPT4o",
+    "trajectory_chars": 7445,
+    "n_steps": 6,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.3",
+      "1.5",
+      "2.2"
+    ]
+  },
+  "mast-meta-g-0069": {
+    "source_framework": "MetaGPT",
+    "benchmark_name": "ProgramDev",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 69,
+    "source_key": "MetaGPT_ProgramDev2_GPT4o",
+    "trajectory_chars": 8764,
+    "n_steps": 6,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.3",
+      "1.5",
+      "2.2"
+    ]
+  },
+  "mast-meta-g-0070": {
+    "source_framework": "MetaGPT",
+    "benchmark_name": "ProgramDev",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 70,
+    "source_key": "MetaGPT_ProgramDev2_GPT4o",
+    "trajectory_chars": 7385,
+    "n_steps": 6,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.3",
+      "1.5"
+    ]
+  },
+  "mast-meta-g-0078": {
+    "source_framework": "MetaGPT",
+    "benchmark_name": "ProgramDev",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 78,
+    "source_key": "MetaGPT_ProgramDev2_GPT4o",
+    "trajectory_chars": 9548,
+    "n_steps": 6,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.3",
+      "1.5"
+    ]
+  },
+  "mast-meta-g-0083": {
+    "source_framework": "MetaGPT",
+    "benchmark_name": "ProgramDev",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 83,
+    "source_key": "MetaGPT_ProgramDev2_GPT4o",
+    "trajectory_chars": 9110,
+    "n_steps": 6,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.5"
+    ]
+  },
+  "mast-meta-g-0086": {
+    "source_framework": "MetaGPT",
+    "benchmark_name": "ProgramDev",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 86,
+    "source_key": "MetaGPT_ProgramDev2_GPT4o",
+    "trajectory_chars": 8216,
+    "n_steps": 6,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.3",
+      "1.5"
+    ]
+  },
+  "mast-meta-g-0087": {
+    "source_framework": "MetaGPT",
+    "benchmark_name": "ProgramDev",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 87,
+    "source_key": "MetaGPT_ProgramDev2_GPT4o",
+    "trajectory_chars": 8260,
+    "n_steps": 6,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.3",
+      "1.5"
+    ]
+  },
+  "mast-meta-g-0096": {
+    "source_framework": "MetaGPT",
+    "benchmark_name": "ProgramDev",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 96,
+    "source_key": "MetaGPT_ProgramDev2_GPT4o",
+    "trajectory_chars": 8164,
+    "n_steps": 6,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.3"
+    ]
+  },
+  "mast-meta-c-0017": {
+    "source_framework": "MetaGPT",
+    "benchmark_name": "ProgramDev",
+    "llm_name": "Claude",
+    "source_trace_id": 17,
+    "source_key": "MetaGPT_ProgramDev2_Claude",
+    "trajectory_chars": 8296,
+    "n_steps": 6,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.3",
+      "3.2"
+    ]
+  },
+  "mast-meta-c-0019": {
+    "source_framework": "MetaGPT",
+    "benchmark_name": "ProgramDev",
+    "llm_name": "Claude",
+    "source_trace_id": 19,
+    "source_key": "MetaGPT_ProgramDev2_Claude",
+    "trajectory_chars": 9297,
+    "n_steps": 6,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.3",
+      "3.2"
+    ]
+  },
+  "mast-meta-c-0021": {
+    "source_framework": "MetaGPT",
+    "benchmark_name": "ProgramDev",
+    "llm_name": "Claude",
+    "source_trace_id": 21,
+    "source_key": "MetaGPT_ProgramDev2_Claude",
+    "trajectory_chars": 13393,
+    "n_steps": 6,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.3"
+    ]
+  },
+  "mast-meta-c-0066": {
+    "source_framework": "MetaGPT",
+    "benchmark_name": "ProgramDev",
+    "llm_name": "Claude",
+    "source_trace_id": 66,
+    "source_key": "MetaGPT_ProgramDev2_Claude",
+    "trajectory_chars": 9746,
+    "n_steps": 6,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.3",
+      "1.5",
+      "2.2"
+    ]
+  },
+  "mast-meta-c-0069": {
+    "source_framework": "MetaGPT",
+    "benchmark_name": "ProgramDev",
+    "llm_name": "Claude",
+    "source_trace_id": 69,
+    "source_key": "MetaGPT_ProgramDev2_Claude",
+    "trajectory_chars": 10072,
+    "n_steps": 6,
+    "label": "looping",
+    "fm_codes_flagged": [
+      "1.3",
+      "1.5",
+      "2.2"
+    ]
+  },
+  "mast-meta-g-0003": {
+    "source_framework": "MetaGPT",
+    "benchmark_name": "ProgramDev",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 3,
+    "source_key": "MetaGPT_ProgramDev_GPT4o",
+    "trajectory_chars": 4337,
+    "n_steps": 6,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "2.2",
+      "2.3"
+    ]
+  },
+  "mast-ag2-g-0003": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 3,
+    "source_key": "AG2_GSM_Plus_GPT4o",
+    "trajectory_chars": 4531,
+    "n_steps": 6,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "2.2",
+      "2.3"
+    ]
+  },
+  "mast-ag2-c-0003": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 3,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 4134,
+    "n_steps": 4,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "2.2",
+      "2.3"
+    ]
+  },
+  "mast-ag2-c-0035": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 35,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3488,
+    "n_steps": 4,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "2.6",
+      "3.1"
+    ]
+  },
+  "mast-ag2-c-0036": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 36,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 18806,
+    "n_steps": 4,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "2.2",
+      "2.6"
+    ]
+  },
+  "mast-ag2-c-0045": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 45,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 4403,
+    "n_steps": 4,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "1.3",
+      "2.2",
+      "2.6",
+      "3.2"
+    ]
+  },
+  "mast-ag2-c-0055": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 55,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3946,
+    "n_steps": 3,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "2.6"
+    ]
+  },
+  "mast-ag2-c-0060": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 60,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 5678,
+    "n_steps": 8,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "1.3",
+      "1.5",
+      "2.2",
+      "2.3",
+      "2.6"
+    ]
+  },
+  "mast-ag2-c-0061": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 61,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3965,
+    "n_steps": 4,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "1.3",
+      "1.5",
+      "2.2",
+      "2.6"
+    ]
+  },
+  "mast-ag2-c-0062": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 62,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3143,
+    "n_steps": 4,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "1.3",
+      "1.5",
+      "2.6"
+    ]
+  },
+  "mast-ag2-c-0063": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 63,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 5583,
+    "n_steps": 4,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "1.3",
+      "1.5",
+      "2.2",
+      "2.6"
+    ]
+  },
+  "mast-ag2-c-0064": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 64,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3189,
+    "n_steps": 4,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "1.3",
+      "1.4",
+      "1.5",
+      "2.2",
+      "2.3",
+      "2.6"
+    ]
+  },
+  "mast-ag2-c-0065": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 65,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3408,
+    "n_steps": 4,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "1.3",
+      "1.4",
+      "1.5",
+      "2.1",
+      "2.6"
+    ]
+  },
+  "mast-ag2-c-0071": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 71,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3263,
+    "n_steps": 4,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "1.3",
+      "1.5",
+      "2.2",
+      "2.6"
+    ]
+  },
+  "mast-ag2-c-0072": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 72,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3625,
+    "n_steps": 4,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "1.3",
+      "1.5",
+      "2.6"
+    ]
+  },
+  "mast-ag2-c-0073": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 73,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 7027,
+    "n_steps": 8,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "1.3",
+      "1.5",
+      "2.6"
+    ]
+  },
+  "mast-ag2-c-0080": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 80,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3731,
+    "n_steps": 4,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "1.3",
+      "1.5",
+      "2.6"
+    ]
+  },
+  "mast-ag2-c-0082": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 82,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 5110,
+    "n_steps": 6,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "1.5",
+      "2.6",
+      "3.2"
+    ]
+  },
+  "mast-ag2-c-0084": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 84,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 4555,
+    "n_steps": 4,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "1.3",
+      "1.5",
+      "2.3",
+      "2.6",
+      "3.1"
+    ]
+  },
+  "mast-ag2-c-0085": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 85,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 2991,
+    "n_steps": 4,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "1.3",
+      "1.5",
+      "2.3"
+    ]
+  },
+  "mast-ag2-c-0088": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 88,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 4228,
+    "n_steps": 4,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "1.3",
+      "1.5",
+      "2.2",
+      "2.3"
+    ]
+  },
+  "mast-ag2-c-0104": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 104,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3349,
+    "n_steps": 4,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "1.3",
+      "1.4",
+      "1.5",
+      "2.2"
+    ]
+  },
+  "mast-ag2-c-0105": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 105,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 12597,
+    "n_steps": 14,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "2.2",
+      "2.6"
+    ]
+  },
+  "mast-ag2-c-0107": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 107,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3474,
+    "n_steps": 4,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "2.6"
+    ]
+  },
+  "mast-ag2-c-0108": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 108,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 4402,
+    "n_steps": 4,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "1.3",
+      "2.3"
+    ]
+  },
+  "mast-ag2-c-0116": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 116,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3688,
+    "n_steps": 4,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "1.3",
+      "2.6",
+      "3.1",
+      "3.2"
+    ]
+  },
+  "mast-ag2-c-0117": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 117,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3804,
+    "n_steps": 4,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "1.3",
+      "2.6",
+      "3.2"
+    ]
+  },
+  "mast-ag2-c-0118": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 118,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 4748,
+    "n_steps": 4,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "2.3",
+      "2.6"
+    ]
+  },
+  "mast-ag2-c-0119": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 119,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 4719,
+    "n_steps": 4,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "1.3",
+      "2.3",
+      "2.6",
+      "3.1",
+      "3.2"
+    ]
+  },
+  "mast-ag2-c-0120": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 120,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 4160,
+    "n_steps": 4,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "2.2",
+      "2.3",
+      "2.6",
+      "3.1"
+    ]
+  },
+  "mast-ag2-c-0128": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 128,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3634,
+    "n_steps": 3,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "2.6"
+    ]
+  },
+  "mast-ag2-c-0136": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 136,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3906,
+    "n_steps": 4,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "2.2",
+      "2.6"
+    ]
+  },
+  "mast-ag2-c-0138": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 138,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 4028,
+    "n_steps": 4,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "2.6"
+    ]
+  },
+  "mast-ag2-c-0146": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 146,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 4193,
+    "n_steps": 4,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "2.2",
+      "2.3",
+      "2.6"
+    ]
+  },
+  "mast-ag2-c-0150": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 150,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 2825,
+    "n_steps": 4,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "2.6"
+    ]
+  },
+  "mast-ag2-c-0152": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 152,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 5838,
+    "n_steps": 5,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "2.6",
+      "3.2"
+    ]
+  },
+  "mast-ag2-c-0156": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 156,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3645,
+    "n_steps": 4,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "2.6",
+      "3.1"
+    ]
+  },
+  "mast-ag2-c-0157": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 157,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 6507,
+    "n_steps": 4,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "2.6",
+      "3.1"
+    ]
+  },
+  "mast-ag2-c-0158": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 158,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 2952,
+    "n_steps": 4,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "2.6"
+    ]
+  },
+  "mast-ag2-c-0165": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 165,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3418,
+    "n_steps": 4,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "2.2",
+      "2.6",
+      "3.1"
+    ]
+  },
+  "mast-ag2-c-0166": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 166,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3897,
+    "n_steps": 4,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "2.2",
+      "2.6",
+      "3.1",
+      "3.2"
+    ]
+  },
+  "mast-ag2-c-0168": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 168,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3458,
+    "n_steps": 4,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "2.6",
+      "3.1"
+    ]
+  },
+  "mast-ag2-c-0169": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 169,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3293,
+    "n_steps": 4,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "1.3",
+      "2.6"
+    ]
+  },
+  "mast-ag2-c-0170": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 170,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3499,
+    "n_steps": 2,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "1.3",
+      "2.2",
+      "2.6",
+      "3.1"
+    ]
+  },
+  "mast-ag2-c-0171": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 171,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3615,
+    "n_steps": 4,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "1.5",
+      "2.2",
+      "2.3",
+      "2.6",
+      "3.1",
+      "3.2"
+    ]
+  },
+  "mast-ag2-c-0173": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 173,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 4471,
+    "n_steps": 4,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "1.3",
+      "1.4",
+      "1.5",
+      "2.2",
+      "2.6",
+      "3.1",
+      "3.2"
+    ]
+  },
+  "mast-ag2-c-0175": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 175,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 8896,
+    "n_steps": 6,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "2.6",
+      "3.1"
+    ]
+  },
+  "mast-ag2-c-0177": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 177,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 4122,
+    "n_steps": 4,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "2.2",
+      "2.6",
+      "3.1"
+    ]
+  },
+  "mast-ag2-c-0178": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 178,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 4020,
+    "n_steps": 4,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "1.3",
+      "2.6"
+    ]
+  },
+  "mast-ag2-c-0181": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 181,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 15939,
+    "n_steps": 22,
+    "label": "drifting",
+    "fm_codes_flagged": [
+      "1.3",
+      "2.6"
+    ]
+  },
+  "mast-meta-g-0005": {
+    "source_framework": "MetaGPT",
+    "benchmark_name": "ProgramDev",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 5,
+    "source_key": "MetaGPT_ProgramDev_GPT4o",
+    "trajectory_chars": 4425,
+    "n_steps": 6,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "1.1",
+      "2.6",
+      "3.3"
+    ]
+  },
+  "mast-meta-g-0006": {
+    "source_framework": "MetaGPT",
+    "benchmark_name": "ProgramDev",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 6,
+    "source_key": "MetaGPT_ProgramDev_GPT4o",
+    "trajectory_chars": 7088,
+    "n_steps": 6,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "1.1"
+    ]
+  },
+  "mast-meta-g-0007": {
+    "source_framework": "MetaGPT",
+    "benchmark_name": "ProgramDev",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 7,
+    "source_key": "MetaGPT_ProgramDev_GPT4o",
+    "trajectory_chars": 6496,
+    "n_steps": 6,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "1.3",
+      "3.3"
+    ]
+  },
+  "mast-meta-g-0008": {
+    "source_framework": "MetaGPT",
+    "benchmark_name": "ProgramDev",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 8,
+    "source_key": "MetaGPT_ProgramDev_GPT4o",
+    "trajectory_chars": 9652,
+    "n_steps": 6,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "1.1",
+      "1.3",
+      "1.5",
+      "2.2",
+      "2.3",
+      "2.4",
+      "2.6",
+      "3.1",
+      "3.3"
+    ]
+  },
+  "mast-meta-g-0010": {
+    "source_framework": "MetaGPT",
+    "benchmark_name": "ProgramDev",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 10,
+    "source_key": "MetaGPT_ProgramDev_GPT4o",
+    "trajectory_chars": 9105,
+    "n_steps": 6,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "1.3",
+      "1.4",
+      "1.5",
+      "2.1",
+      "3.3"
+    ]
+  },
+  "mast-meta-g-0011": {
+    "source_framework": "MetaGPT",
+    "benchmark_name": "ProgramDev",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 11,
+    "source_key": "MetaGPT_ProgramDev_GPT4o",
+    "trajectory_chars": 7665,
+    "n_steps": 6,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "1.1"
+    ]
+  },
+  "mast-meta-g-0012": {
+    "source_framework": "MetaGPT",
+    "benchmark_name": "ProgramDev",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 12,
+    "source_key": "MetaGPT_ProgramDev_GPT4o",
+    "trajectory_chars": 9393,
+    "n_steps": 6,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "3.3"
+    ]
+  },
+  "mast-meta-g-0015": {
+    "source_framework": "MetaGPT",
+    "benchmark_name": "ProgramDev",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 15,
+    "source_key": "MetaGPT_ProgramDev_GPT4o",
+    "trajectory_chars": 10766,
+    "n_steps": 6,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "1.1",
+      "3.2"
+    ]
+  },
+  "mast-meta-g-0018": {
+    "source_framework": "MetaGPT",
+    "benchmark_name": "ProgramDev",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 18,
+    "source_key": "MetaGPT_ProgramDev_GPT4o",
+    "trajectory_chars": 9514,
+    "n_steps": 6,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "1.1",
+      "2.6",
+      "3.3"
+    ]
+  },
+  "mast-meta-g-0027": {
+    "source_framework": "MetaGPT",
+    "benchmark_name": "ProgramDev",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 27,
+    "source_key": "MetaGPT_ProgramDev_GPT4o",
+    "trajectory_chars": 8159,
+    "n_steps": 6,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "1.1",
+      "2.6",
+      "3.3"
+    ]
+  },
+  "mast-ag2-g-0005": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 5,
+    "source_key": "AG2_GSM_Plus_GPT4o",
+    "trajectory_chars": 5927,
+    "n_steps": 6,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "1.1",
+      "2.6",
+      "3.3"
+    ]
+  },
+  "mast-ag2-g-0006": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 6,
+    "source_key": "AG2_GSM_Plus_GPT4o",
+    "trajectory_chars": 3964,
+    "n_steps": 4,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "1.1"
+    ]
+  },
+  "mast-ag2-g-0007": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 7,
+    "source_key": "AG2_GSM_Plus_GPT4o",
+    "trajectory_chars": 5461,
+    "n_steps": 6,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "1.3",
+      "3.3"
+    ]
+  },
+  "mast-ag2-g-0008": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 8,
+    "source_key": "AG2_GSM_Plus_GPT4o",
+    "trajectory_chars": 4970,
+    "n_steps": 4,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "1.1",
+      "1.3",
+      "1.5",
+      "2.2",
+      "2.3",
+      "2.4",
+      "2.6",
+      "3.1",
+      "3.3"
+    ]
+  },
+  "mast-ag2-g-0010": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 10,
+    "source_key": "AG2_GSM_Plus_GPT4o",
+    "trajectory_chars": 6111,
+    "n_steps": 6,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "1.3",
+      "1.4",
+      "1.5",
+      "2.1",
+      "3.3"
+    ]
+  },
+  "mast-ag2-g-0011": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 11,
+    "source_key": "AG2_GSM_Plus_GPT4o",
+    "trajectory_chars": 4185,
+    "n_steps": 6,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "1.1"
+    ]
+  },
+  "mast-ag2-g-0012": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 12,
+    "source_key": "AG2_GSM_Plus_GPT4o",
+    "trajectory_chars": 4585,
+    "n_steps": 6,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "3.3"
+    ]
+  },
+  "mast-ag2-g-0015": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 15,
+    "source_key": "AG2_GSM_Plus_GPT4o",
+    "trajectory_chars": 8698,
+    "n_steps": 8,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "1.1",
+      "3.2"
+    ]
+  },
+  "mast-ag2-g-0018": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 18,
+    "source_key": "AG2_GSM_Plus_GPT4o",
+    "trajectory_chars": 4815,
+    "n_steps": 6,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "1.1",
+      "2.6",
+      "3.3"
+    ]
+  },
+  "mast-ag2-g-0027": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "GPT-4o",
+    "source_trace_id": 27,
+    "source_key": "AG2_GSM_Plus_GPT4o",
+    "trajectory_chars": 6307,
+    "n_steps": 8,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "1.1",
+      "2.6",
+      "3.3"
+    ]
+  },
+  "mast-ag2-c-0005": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 5,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3412,
+    "n_steps": 4,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "1.1",
+      "2.6",
+      "3.3"
+    ]
+  },
+  "mast-ag2-c-0006": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 6,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 4141,
+    "n_steps": 4,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "1.1"
+    ]
+  },
+  "mast-ag2-c-0007": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 7,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3554,
+    "n_steps": 4,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "1.3",
+      "3.3"
+    ]
+  },
+  "mast-ag2-c-0008": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 8,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 7461,
+    "n_steps": 8,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "1.1",
+      "1.3",
+      "1.5",
+      "2.2",
+      "2.3",
+      "2.4",
+      "2.6",
+      "3.1",
+      "3.3"
+    ]
+  },
+  "mast-ag2-c-0010": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 10,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3078,
+    "n_steps": 4,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "1.3",
+      "1.4",
+      "1.5",
+      "2.1",
+      "3.3"
+    ]
+  },
+  "mast-ag2-c-0011": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 11,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3457,
+    "n_steps": 4,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "1.1"
+    ]
+  },
+  "mast-ag2-c-0012": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 12,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 4524,
+    "n_steps": 4,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "3.3"
+    ]
+  },
+  "mast-ag2-c-0015": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 15,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3754,
+    "n_steps": 4,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "1.1",
+      "3.2"
+    ]
+  },
+  "mast-ag2-c-0018": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 18,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3544,
+    "n_steps": 4,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "1.1",
+      "2.6",
+      "3.3"
+    ]
+  },
+  "mast-ag2-c-0027": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 27,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 5862,
+    "n_steps": 6,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "1.1",
+      "2.6",
+      "3.3"
+    ]
+  },
+  "mast-ag2-c-0031": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 31,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3697,
+    "n_steps": 4,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "2.6",
+      "3.3"
+    ]
+  },
+  "mast-ag2-c-0032": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 32,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 2867,
+    "n_steps": 4,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "2.6",
+      "3.3"
+    ]
+  },
+  "mast-ag2-c-0033": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 33,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 4117,
+    "n_steps": 4,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "3.3"
+    ]
+  },
+  "mast-ag2-c-0037": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 37,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 4424,
+    "n_steps": 3,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "2.2",
+      "2.6",
+      "3.3"
+    ]
+  },
+  "mast-ag2-c-0038": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 38,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3334,
+    "n_steps": 4,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "1.1",
+      "1.5",
+      "2.2",
+      "3.2"
+    ]
+  },
+  "mast-ag2-c-0040": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 40,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 4308,
+    "n_steps": 4,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "1.1",
+      "1.3",
+      "3.3"
+    ]
+  },
+  "mast-ag2-c-0041": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 41,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3439,
+    "n_steps": 4,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "3.3"
+    ]
+  },
+  "mast-ag2-c-0043": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 43,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 4129,
+    "n_steps": 4,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "3.3"
+    ]
+  },
+  "mast-ag2-c-0044": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 44,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 4164,
+    "n_steps": 4,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "1.1",
+      "2.2",
+      "3.2"
+    ]
+  },
+  "mast-ag2-c-0046": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 46,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3640,
+    "n_steps": 4,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "1.1",
+      "2.2",
+      "2.6",
+      "3.2"
+    ]
+  },
+  "mast-ag2-c-0047": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 47,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3476,
+    "n_steps": 4,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "1.1",
+      "1.3",
+      "3.3"
+    ]
+  },
+  "mast-ag2-c-0048": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 48,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3269,
+    "n_steps": 4,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "1.1",
+      "3.1",
+      "3.2"
+    ]
+  },
+  "mast-ag2-c-0051": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 51,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 4527,
+    "n_steps": 4,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "2.2",
+      "3.3"
+    ]
+  },
+  "mast-ag2-c-0056": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 56,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 6617,
+    "n_steps": 8,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "1.1",
+      "2.3",
+      "3.2"
+    ]
+  },
+  "mast-ag2-c-0057": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 57,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 9742,
+    "n_steps": 6,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "1.1",
+      "2.2",
+      "2.3",
+      "2.6"
+    ]
+  },
+  "mast-ag2-c-0067": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 67,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3974,
+    "n_steps": 4,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "1.1",
+      "1.3",
+      "1.5",
+      "2.2",
+      "2.3",
+      "2.6",
+      "3.3"
+    ]
+  },
+  "mast-ag2-c-0068": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 68,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 6174,
+    "n_steps": 8,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "1.1",
+      "1.3",
+      "1.4",
+      "1.5",
+      "2.1",
+      "2.2",
+      "2.3",
+      "2.4",
+      "2.6",
+      "3.1",
+      "3.3"
+    ]
+  },
+  "mast-ag2-c-0075": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 75,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 4392,
+    "n_steps": 2,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "1.3",
+      "1.5",
+      "2.6",
+      "3.1",
+      "3.3"
+    ]
+  },
+  "mast-ag2-c-0076": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 76,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3521,
+    "n_steps": 4,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "1.1",
+      "1.5",
+      "3.1",
+      "3.3"
+    ]
+  },
+  "mast-ag2-c-0077": {
+    "source_framework": "AG2",
+    "benchmark_name": "GSM",
+    "llm_name": "Claude",
+    "source_trace_id": 77,
+    "source_key": "AG2_GSM_Plus_Claude",
+    "trajectory_chars": 3425,
+    "n_steps": 4,
+    "label": "failing",
+    "fm_codes_flagged": [
+      "1.3",
+      "1.5",
+      "2.3",
+      "3.3"
+    ]
+  }
+}
